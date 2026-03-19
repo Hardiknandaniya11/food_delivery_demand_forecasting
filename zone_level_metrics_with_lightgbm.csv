@@ -1,0 +1,41 @@
+Zone,Model,Zone_Type,MAE,RMSE,MAPE,sMAPE,MASE,R²,Accuracy (%)
+Chittaranjan Park,ARIMA,Low-demand,0.06,0.25,100.0,200.0,,-0.065,-6.5
+Chittaranjan Park,RF,Low-demand,0.73,2.33,730.81,197.4,,-94.758,-9475.8
+Chittaranjan Park,XGBoost,Low-demand,1.02,3.22,1054.45,196.93,,-181.13,-18113.0
+Chittaranjan Park,LightGBM,Low-demand,1.6,4.45,1445.75,198.48,,-346.673,-34667.3
+Chittaranjan Park,Ensemble,Low-demand,0.26,0.83,232.32,194.39,,-10.97,-1097.0
+DLF Phase 1,ARIMA,High-demand,8.1,10.09,37.4,33.37,0.6,-0.01,-1.0
+DLF Phase 1,RF,High-demand,7.39,9.77,32.81,30.22,0.55,0.054,5.4
+DLF Phase 1,XGBoost,High-demand,7.98,10.52,37.48,32.39,0.59,-0.098,-9.8
+DLF Phase 1,LightGBM,High-demand,7.6,10.87,33.72,30.98,0.56,-0.173,-17.3
+DLF Phase 1,Ensemble,High-demand,7.73,9.87,35.19,31.82,0.57,0.033,3.3
+Greater Kailash 2 (GK2),ARIMA,High-demand,10.06,13.06,21.1,20.46,0.46,-0.002,-0.2
+Greater Kailash 2 (GK2),RF,High-demand,8.61,11.57,16.56,17.7,0.4,0.213,21.3
+Greater Kailash 2 (GK2),XGBoost,High-demand,9.64,12.2,19.0,20.76,0.44,0.126,12.6
+Greater Kailash 2 (GK2),LightGBM,High-demand,9.62,12.84,18.65,20.5,0.44,0.031,3.1
+Greater Kailash 2 (GK2),Ensemble,High-demand,8.65,11.89,17.33,17.48,0.4,0.169,16.9
+Sector 135,ARIMA,High-demand,5.15,6.65,44.47,37.92,0.46,-0.02,-2.0
+Sector 135,RF,High-demand,5.04,6.08,48.83,37.43,0.45,0.145,14.5
+Sector 135,XGBoost,High-demand,5.66,6.61,58.79,41.73,0.51,-0.009,-0.9
+Sector 135,LightGBM,High-demand,5.58,6.74,55.75,42.39,0.5,-0.048,-4.8
+Sector 135,Ensemble,High-demand,5.05,6.29,45.8,37.29,0.45,0.085,8.5
+Sector 4,ARIMA,High-demand,12.88,16.13,32.23,29.55,0.82,0.029,2.9
+Sector 4,RF,High-demand,10.96,15.96,24.59,24.65,0.7,0.049,4.9
+Sector 4,XGBoost,High-demand,11.01,16.08,24.79,25.3,0.7,0.035,3.5
+Sector 4,LightGBM,High-demand,11.26,16.57,24.73,26.82,0.72,-0.024,-2.4
+Sector 4,Ensemble,High-demand,11.92,15.72,28.68,27.27,0.76,0.078,7.8
+Shahdara,ARIMA,Low-demand,3.28,3.47,62.32,149.99,2.01,-1.615,-161.5
+Shahdara,RF,Low-demand,5.61,5.92,155.34,158.41,3.44,-6.605,-660.5
+Shahdara,XGBoost,Low-demand,5.43,5.77,148.37,157.79,3.33,-6.234,-623.4
+Shahdara,LightGBM,Low-demand,4.89,5.28,113.51,154.16,3.0,-5.06,-506.0
+Shahdara,Ensemble,Low-demand,4.17,4.38,97.17,153.58,2.56,-3.156,-315.6
+Sikandarpur,ARIMA,Low-demand,0.03,0.17,100.0,200.0,,-0.031,-3.1
+Sikandarpur,RF,Low-demand,5.1,6.39,773.44,198.75,,-1389.263,-138926.3
+Sikandarpur,XGBoost,Low-demand,6.59,8.31,1140.46,198.7,,-2346.305,-234630.5
+Sikandarpur,LightGBM,Low-demand,7.58,9.56,1348.08,199.19,,-3111.316,-311131.6
+Sikandarpur,Ensemble,Low-demand,2.02,2.54,249.38,197.3,,-217.985,-21798.5
+Vasant Kunj,ARIMA,Low-demand,6.5,6.89,50.0,167.6,1.09,-1.529,-152.9
+Vasant Kunj,RF,Low-demand,5.46,5.68,66.61,168.34,0.92,-0.72,-72.0
+Vasant Kunj,XGBoost,Low-demand,5.65,5.97,55.2,167.03,0.95,-0.9,-90.0
+Vasant Kunj,LightGBM,Low-demand,5.13,5.34,57.63,168.03,0.86,-0.518,-51.8
+Vasant Kunj,Ensemble,Low-demand,6.08,6.37,56.65,167.97,1.02,-1.161,-116.1

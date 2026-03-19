@@ -1,0 +1,27 @@
+feature,importance
+discount_rate,502
+rolling_mean_7,368
+avg_bill,346
+avg_distance,342
+rolling_std_7,325
+lag_14,294
+lag_1,279
+day_of_month,268
+lag_28,255
+day_of_year,242
+lag_7,235
+day_of_week,112
+dow_sin,102
+dow_cos,88
+week_of_year,69
+zone_Greater Kailash 2 (GK2),61
+days_since_start,44
+zone_DLF Phase 1,17
+month,10
+zone_Sector 4,8
+is_weekend,6
+zone_Sector 135,6
+zone_Vasant Kunj,2
+zone_Chittaranjan Park,1
+zone_Shahdara,1
+zone_Sikandarpur,0

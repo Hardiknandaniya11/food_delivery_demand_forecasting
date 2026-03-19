@@ -1,0 +1,27 @@
+feature,importance
+rolling_mean_7,0.37653568
+lag_28,0.12559646
+zone_Greater Kailash 2 (GK2),0.058512952
+lag_14,0.048644584
+zone_DLF Phase 1,0.04700086
+dow_sin,0.032939464
+days_since_start,0.03288841
+zone_Vasant Kunj,0.029323947
+discount_rate,0.02891158
+zone_Sector 4,0.02776923
+day_of_week,0.025799388
+avg_bill,0.02097937
+day_of_month,0.017230464
+lag_7,0.016358634
+avg_distance,0.015799958
+day_of_year,0.012925845
+is_weekend,0.012656557
+lag_1,0.012574784
+rolling_std_7,0.011825629
+month,0.01173299
+dow_cos,0.010581569
+week_of_year,0.010557917
+zone_Sector 135,0.009219897
+zone_Shahdara,0.0036338472
+zone_Chittaranjan Park,0.0
+zone_Sikandarpur,0.0

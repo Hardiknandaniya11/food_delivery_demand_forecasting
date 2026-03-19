@@ -1,0 +1,30 @@
+avg_bill
+avg_distance
+discount_rate
+day_of_week
+day_of_month
+month
+week_of_year
+day_of_year
+is_weekend
+dow_sin
+dow_cos
+days_since_start
+lag_1
+lag_7
+lag_14
+lag_28
+rolling_mean_7
+rolling_std_7
+rolling_mean_14
+rolling_std_14
+rolling_mean_28
+rolling_std_28
+zone_Chittaranjan Park
+zone_DLF Phase 1
+zone_Greater Kailash 2 (GK2)
+zone_Sector 135
+zone_Sector 4
+zone_Shahdara
+zone_Sikandarpur
+zone_Vasant Kunj
